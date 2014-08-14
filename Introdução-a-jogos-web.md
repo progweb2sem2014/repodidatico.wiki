@@ -1,6 +1,6 @@
 Data: 15/08/2014.
 
-<iframe src="https://docs.google.com/presentation/d/1XAykYCQh_hRN1X2ftmy9qGVzIMbTvaxDyiXOk1gPsr8/embed?start=false&loop=false&delayms=60000" frameborder="0" width="750" height="451" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
+[Link para apresentação](https://docs.google.com/presentation/d/1XAykYCQh_hRN1X2ftmy9qGVzIMbTvaxDyiXOk1gPsr8/pub?start=false&loop=false&delayms=3000)
 
 #### Links relevantes
 
