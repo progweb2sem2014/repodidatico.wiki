@@ -5,8 +5,8 @@ Direcionamentos práticos. Introdução a jogos web, contextualização e justif
 
 #### 15/08 - Introdução ao desenvolvimento de jogos para web
 
-Histórico de jogos na web. Cronologia de plataformas e tecnologias.
-O ambiente web. Breve histórico da internet. A relação cliente-servidor. Conjuntura atual.
+Breve histórico da internet e da web. O ambiente web. A relação cliente-servidor. Conjuntura atual.
+Histórico de jogos na web. Cronologia de plataformas e tecnologias. Debate sobre jogos notáveis, portais e tendências. 
 
 #### 22/08 - Introdução às tecnologias do browser
 
