@@ -3,6 +3,7 @@ Aqui é onde você vai encontrar os materiais teóricos, conteúdos e links do c
 + [[Cronograma semanal]]
 + [[Links importantes]]
 + [[Referências e tutoriais]]
++ [[Bibliografia]]
 
 Este é um repositório em criação, espere mudanças ao longo do semestre.
 
