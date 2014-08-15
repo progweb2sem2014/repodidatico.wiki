@@ -48,6 +48,6 @@ Data: 15/08/2014.
 + [Club Penguin](http://en.wikipedia.org/wiki/Club_penguin)
 + [8BitMMO](http://en.wikipedia.org/wiki/8BitMMO)
 + [Farmville](http://en.wikipedia.org/wiki/Farmville)
-+ [Realm of the Mad God](http://en.wikipedia.org/wiki/Realm_of_the_Mad_God))
++ [Realm of the Mad God](http://en.wikipedia.org/wiki/Realm_of_the_Mad_God)
 + [Helicopter game](http://www.helicoptergame.net/)
 + [Grow games](http://www.eyezmaze.com/)
