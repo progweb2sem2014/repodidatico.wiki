@@ -8,17 +8,13 @@ Direcionamentos práticos. Introdução a jogos web, contextualização e justif
 Breve histórico da internet e da web. O ambiente web. A relação cliente-servidor. Conjuntura atual.
 Histórico de jogos na web. Cronologia de plataformas e tecnologias. Debate sobre jogos notáveis, portais e tendências. 
 
-#### 22/08 - Introdução às tecnologias do browser
+#### 29/08 - As tecnologias do browser e programando jogos no browser
 
-Introdução a JavaScript, HTML e CSS. Conceitos de programação JS: programação OO, programação funcional e dinâmica. Exercícios de JS em sala e para casa.
-
-#### 29/08 - Programando jogos no browser e a engine Phaser
-
-Introdução a programação de jogos em JavaScript usando o canvas. Panorama de engines. Introdução a engine Phaser. Começo de tutorial de jogo simples.
+Introdução a JavaScript, HTML e CSS. Conceitos de programação JS: programação OO, programação funcional e dinâmica. Exercícios de JS em sala e para casa. Introdução a programação de jogos em JavaScript usando o canvas. Panorama de engines.
 
 #### 05/09 - Criação passo-a-passo de jogo arcade
 
-Preload, programação visual, lógica de jogo, sons, arquitetura e lógica de um jogo em Phaser. Introdução ao projeto de jogo individual.
+Introdução a engine Phaser. Começo de tutorial de jogo simples. Preload, programação visual, lógica de jogo, sons, arquitetura e lógica de um jogo em Phaser. Introdução ao projeto de jogo individual.
 
 #### 12/09 - Oficina de jogo individual 1
 
