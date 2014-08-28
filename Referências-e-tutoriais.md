@@ -11,6 +11,7 @@ Links para tutoriais, referências e outros materiais onlie que vamos utilizar d
 
 + [W3Schools](http://www.w3schools.com/js/default.asp)
 + [Princípios de Javascript](http://msdn.microsoft.com/pt-br/library/6974wx4d(v=vs.94).aspx>)
++ [Javascript no CodeCademy](http://www.codecademy.com/pt-BR/tracks/javascript)
 
 #### Versionamento e Git
 

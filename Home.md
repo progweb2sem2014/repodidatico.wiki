@@ -9,4 +9,8 @@ Este é um repositório em criação, espere mudanças ao longo do semestre.
 
 ---
 
-### Aula 15-08: [[Introdução a jogos web]]
+### Aula 29-08: [[Tecnologias do browser]] 
+
+##### Aula 15-08: [[Introdução a jogos web]]
+
+
