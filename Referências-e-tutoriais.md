@@ -13,6 +13,12 @@ Links para tutoriais, referências e outros materiais onlie que vamos utilizar d
 + [Princípios de Javascript](http://msdn.microsoft.com/pt-br/library/6974wx4d(v=vs.94).aspx>)
 + [Javascript no CodeCademy](http://www.codecademy.com/pt-BR/tracks/javascript)
 
+#### HTML e CSS
+
++ [HTML no W3Schools](http://www.w3schools.com/html/default.asp)
++ [tutorial: HTML e CSS no CodeCademy](http://www.codecademy.com/pt-BR/tracks/web)
++ [CSS no W3Schools](http://www.w3schools.com/html/default.asp)
+
 #### Versionamento e Git
 
 + [Tutorial: Git e GitHub para gamedesvs](http://gamedevelopment.tutsplus.com/tutorials/git-and-github-for-game-developers--gamedev-11507)
