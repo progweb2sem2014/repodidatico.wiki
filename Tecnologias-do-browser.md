@@ -65,7 +65,9 @@ body {
 p {
     color : green;
 }
-/* nesse exemplo, os parágrafos serão verdes e  todos outros textos no corpo da página serão vermelhos. */
+/* neste exemplo, os parágrafos serão verdes e
+todos outros textos no corpo da página 
+serão vermelhos. */
 ```
 
 Mais referências e tutoriais sobre HTML e CSS [aqui](https://github.com/progweb2sem2014/repodidatico/wiki/Refer%C3%AAncias-e-tutoriais#html-e-css). Para fazer testes e praticar HTML e CSS, o [Codepen](http://codepen.io/) é uma boa alternativa.
@@ -74,18 +76,44 @@ Mais referências e tutoriais sobre HTML e CSS [aqui](https://github.com/progweb
 
 É uma linguagem de programação de alto nível, que permite o uso de vários apradigmas de programação. É também dinâmica, orientada a objetos (através de protótipos), imperativa e funcional. É através de JS que criamos a maior parte da interatividade dentro de uma página no browser. O Javascript tem acesso a diferentes propriedades e informações contidas numa página e podemos criar **scripts** para manuseá-las.
 
-Código em JS pode estar conectado a uma páginad e duas maneiras principais: através de tags **<script>** e de arquivos externos linkados com tags **<script>**. Exemplo abaixo.
+Código em JS pode estar conectado a uma página de duas maneiras principais: através de tags **<script>** e de arquivos externos linkados com tags **<script>**. Exemplo abaixo.
 
-```javascript
+```html
 <script type="text/javascript">
+// funcao javascript
 function OlaMundo () {
     console.log("ola mundo");
 }
 </script>
 
+// arquivo externo
 <script src="olaMundo.js" />
-
-
 ```
 
-Bibliotecas de JS
+Quando uma página web é carregada no browser, o documento é transformado em uma hierarquia de objetos, acessíveis via código. Essa hierarquia é chamada de [DOM (documento object model)](http://en.wikipedia.org/wiki/Document_Object_Model). Através dela, podemos criar funções para reagir a eventos diversos, alterar propriedades e conteúdo de tags e até criar novos conteúdos a partir de scripts. Exemplo abaixo.
+
+```html
+// quando clicar em qualquer lugar da pagina
+// altera o conteudo do elemento com id "mensagem"
+
+<p id="mensagem"> algum texto anterior </p>
+
+<script type="text/javascript">
+document.addEventListener("click", function(){
+    document.getElementById("mensagem").innerHTML = "Ola Mundo";
+});
+</script>
+```
+
+Como vemos no exemplo, a sintaxe para acessar elementos é um tanto quanto verbosa. Para isso, foram ciradas biliotecas para facilitar esse acessoe  deixar a escrita de Javascript no browser mais simples. Uma das mais populares é o [jQuery](http://jquery.com/). O mesmo código acima ficaria:
+
+```html
+<p id="mensagem"> algum texto anterior </p>
+
+$(document).click(function() {
+  $("#mensagem").text ("Ola Mundo");
+});
+</script>
+```
+
+Existem muitas bibliotecas de Javascript, com objetivos e funcionalidades diferentes. É bastante comum que várias bibliotecas sejam utilizadas ao mesmo tempo em um projeto para web, e a engine [Phaser](http://phaser.io) que vamos utilizar para desenvlver jogos é uma dessas biliotecas. Por sua vez, ela também utiliza a biblioteca [Pixi](http://www.pixijs.com/) para a renderização de gráficos. Essa diversidade e extensibilidade do Javascript é uma de suas principais vantagens, e também uma de suas características mais desorientadoras no início de aprendizado.
