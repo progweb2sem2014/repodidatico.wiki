@@ -42,7 +42,7 @@ Cada tag em HTML pode ter atributos, que especificam como ela funciona. Alguns a
 
 ### [CSS](http://en.wikipedia.org/wiki/Cascading_Style_Sheets)
 
-É uma linguagem que define a apresentaçvão visual de elementos de uma página. Vale tanto para HTML quanto outras linguagens de marcação, como XML. O seu fuuncionamento básico se dá através de **seletores**, que definem os objetos nos quais um determinado estilo será aplicado (seja pela tag, por atributos ou posição relativa), e **propriedades**, onde o estado de cada característica desse objeto é definido. Veja o exemplo abaixo.
+É uma linguagem que define a apresentaçvão visual de elementos de uma página. Vale tanto para HTML quanto outras linguagens de marcação, como XML. O seu fuuncionamento básico se dá através de [**seletores**](http://www.w3schools.com/cssref/css_selectors.asp), que definem os objetos nos quais um determinado estilo será aplicado (seja pela tag, por atributos ou posição relativa), e [**propriedades**](http://www.w3schools.com/cssref/css3_browsersupport.asp), onde o estado de cada característica desse objeto é definido. Veja o exemplo abaixo.
 
 ```css
 /* seletor de paragrafo */
