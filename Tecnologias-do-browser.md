@@ -116,4 +116,4 @@ $(document).click(function() {
 </script>
 ```
 
-Existem muitas bibliotecas de Javascript, com objetivos e funcionalidades diferentes. É bastante comum que várias bibliotecas sejam utilizadas ao mesmo tempo em um projeto para web, e a engine [Phaser](http://phaser.io) que vamos utilizar para desenvlver jogos é uma dessas biliotecas. Por sua vez, ela também utiliza a biblioteca [Pixi](http://www.pixijs.com/) para a renderização de gráficos. Essa diversidade e extensibilidade do Javascript é uma de suas principais vantagens, e também uma de suas características mais desorientadoras no início de aprendizado.
+Existem muitas bibliotecas de Javascript, com objetivos e funcionalidades diferentes. É bastante comum que várias bibliotecas sejam utilizadas ao mesmo tempo em um projeto para web, e a engine [Phaser](http://phaser.io) que vamos utilizar para desenvlver jogos é uma dessas bibliotecas. Por sua vez, ela também utiliza a biblioteca [Pixi](http://www.pixijs.com/) para a renderização de gráficos. Essa diversidade e extensibilidade do Javascript é uma de suas principais vantagens, e também uma de suas características mais desorientadoras no início de aprendizado.
