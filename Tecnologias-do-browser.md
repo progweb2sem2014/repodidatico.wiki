@@ -33,17 +33,35 @@ Aqui está uma lista das principais tags de HTML:
 
 Cada tag em HTML pode ter atributos, que especificam como ela funciona. Alguns atributos se aplicam a todas as tags, como **ids** e **classes** (ambos servem para nomear uma parte do conteúdo da página). Outros são específicos de algumas tags, como **src** (endereço de arquivo referenciado) ou **href** (endereço para link).
 
-### Css
+### [CSS](http://en.wikipedia.org/wiki/Cascading_Style_Sheets)
 
-funcionamento geral: seletores, propriedades, cascata
+É uma linguagem que define a apresentaçvão visual de elementos de uma página. Vale tanto para HTML quanto outras linguagens de marcação, como XML. O seu fuuncionamento básico se dá através de seletores, que definem os objetos nos quais um determinado estilo será aplicado, e propriedades, onde o estado de cada característica desse objeto é definido. Veja o exemplo abaixo.
 
-Exemplos e usos
+```css
+// seletor de paragrafo
+p {
+    // propriedades alteradas
+    color : #ff0000;
+    font-weight : bold;
+}
+```
+
+Outro aspecto importante do CSS é que as regras de estilo são aplicadas em castata, ou seja, regras definidas antes são aplicadas antes que regras posteriores e regras mais específicas tem prioridade sobre regras mais gerais. Veja o exemplo abaixo.
+
+```css
+body {
+    color : red;
+}
+
+p {
+    color : green;
+}
+// nesse exemplo, os parágrafos serão verdes e 
+// todos outros textos no corpo da página serão vermelhos.
+```
 
 Mais referências e tutoriais sobre HTML e CSS [aqui](https://github.com/progweb2sem2014/repodidatico/wiki/Refer%C3%AAncias-e-tutoriais#html-e-css). Para fazer testes e praticar HTML e CSS, o [Codepen](http://codepen.io/) é uma boa alternativa.
 
 Javascript (ou JS)
 
 Bibliotecas de JS
-
-
-<img src="http://paideiabrasil.com.br/festival2014/wp-content/uploads/2014/08/titulo_festival_1.jpg" style="" />
