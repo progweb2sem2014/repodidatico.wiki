@@ -1,5 +1,7 @@
 Nesta aula, vamos aprofundar nosso contato com a linguagem Javascript, nos familiarizando com sua sintaxe e aprendendo a fazer uso de alguns de seus conceitos centrais, como a orientação a objetos.
 
+Nos exercícios, vamos utilizar fluxogramas pra representar algoritmos. [Neste PDF](https://github.com/progweb2sem2014/repodidatico/blob/master/Docs/Dicas_para_codificar_um_fluxograma.pdf?raw=true) você encontra dicas de como representar programas em fluxograma e como traduzir de uma forma para outra.
+
 Para rodar exercícios e exemplos, vamos utilizar a ferramenta [Repl.it](http://repl.it/languages/JavaScript). Aqui você pode encontrar uma lista de [[exercícios de Javascript]] para praticar.
 
 
