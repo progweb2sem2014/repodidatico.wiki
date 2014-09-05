@@ -10,27 +10,27 @@ Histórico de jogos na web. Cronologia de plataformas e tecnologias. Debate sobr
 
 #### 29/08 - As tecnologias do browser e programando jogos no browser
 
-Introdução a JavaScript, HTML e CSS. Conceitos de programação JS: programação OO, programação funcional e dinâmica. Exercícios de JS em sala e para casa. Introdução a programação de jogos em JavaScript usando o canvas. Panorama de engines.
+Introdução a JavaScript, HTML e CSS. Introdução a programação no browser. 
 
-#### 05/09 - Criação passo-a-passo de jogo arcade
+#### 05/09 - Introdução a JavaScript
 
-Introdução a engine Phaser. Começo de tutorial de jogo simples. Preload, programação visual, lógica de jogo, sons, arquitetura e lógica de um jogo em Phaser. Introdução ao projeto de jogo individual.
+Conceitos de programação JS: programação OO, programação funcional e dinâmica. Exercícios de JS em sala e para casa. Introdução a programação de jogos em JavaScript usando o canvas. Panorama de engines. Introdução ao projeto de jogo individual.
 
-#### 12/09 - Oficina de jogo individual 1
+#### 12/09 - Criação passo-a-passo de jogo arcade
+
+Introdução a engine Phaser. Começo de tutorial de jogo simples. Preload, programação visual, lógica de jogo, sons, arquitetura e lógica de um jogo em Phaser. Apresentação das ideias para jogos. Discussão de escopo e técnicas envolvidas.
+
+#### 19/09 - Oficina de jogo individual 1
 
 Apresentação das ideias para jogos. Discussão de escopo e técnicas envolvidas. Oficina de trabalho e supervisão do jogo individual.
 
-#### 19/09 - Oficina de jogo individual 2
+#### 26/09 - Oficina de jogo individual 2
 
-Apresentação de primeiros protótipos. Discussão de problemas encontrados. Tópicos especiais de programação baseados nas dificuldades encontradas.
+Apresentação de primeiros protótipos. Discussão de problemas encontrados. Tópicos especiais de programação baseados nas dificuldades encontradas. Introdução a boas práticas e sistemas de controle de qualidade de projetos web.
 
-#### 26/09 - Oficina de jogo individual 3
+#### 03/10 - Finalização, playtesting e deployment
 
-Finalização e distribuição básica. Correção de bugs. Introdução a boas práticas e sistemas de controle de qualidade de projetos web.
-
-#### 03/10 - Playtesting e deployment
-
-Conceitos de playtesting e distribuição de jogo em Phaser. Entrega do jogo individual. Apresentação do projeto de jogo coletivo.
+Finalização e distribuição básica. Correção de bugs. Conceitos de playtesting e distribuição de jogo em Phaser. Entrega do jogo individual. Apresentação do projeto de jogo coletivo.
 
 #### 10/10 - Oficina de jogo coletivo 1
 
