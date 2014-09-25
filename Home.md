@@ -8,9 +8,9 @@ Aqui é onde você vai encontrar os materiais teóricos, conteúdos e links do c
 Este é um repositório em criação, espere mudanças ao longo do semestre.
 
 ---
-### Aula 19-09: [[Tutorial A Pescaria]]
+#### Aula 19-09: [[Tutorial A Pescaria]]
 
-#### Aula 05-09: [[Introdução a Javascript]]
+##### Aula 05-09: [[Introdução a Javascript]]
 
 ##### Aula 29-08: [[Tecnologias do browser]] 
 
