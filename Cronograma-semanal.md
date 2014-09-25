@@ -16,25 +16,23 @@ Introdução a JavaScript, HTML e CSS. Introdução a programação no browser.
 
 Conceitos de programação JS: programação OO, programação funcional e dinâmica. Exercícios de JS em sala e para casa. Introdução a programação de jogos em JavaScript usando o canvas. Panorama de engines. Introdução ao projeto de jogo individual.
 
-#### 12/09 - Criação passo-a-passo de jogo arcade
+#### 12/09 - Semana Integrada
 
-Introdução a engine Phaser. Começo de tutorial de jogo simples. Preload, programação visual, lógica de jogo, sons, arquitetura e lógica de um jogo em Phaser. Apresentação das ideias para jogos. Discussão de escopo e técnicas envolvidas.
+#### 19/09 - Criação passo-a-passo de jogo arcade
 
-#### 19/09 - Oficina de jogo individual 1
+Introdução a engine Phaser. Começo de tutorial de jogo simples. Preload, programação visual, lógica de jogo, sons, arquitetura e lógica de um jogo em Phaser. 
 
-Apresentação das ideias para jogos. Discussão de escopo e técnicas envolvidas. Oficina de trabalho e supervisão do jogo individual.
+#### 26/09 - Oficina de jogo individual 1
 
-#### 26/09 - Oficina de jogo individual 2
+Apresentação das ideias para jogos. Discussão de escopo e técnicas envolvidas. Oficina de trabalho e supervisão do jogo individual. Tópicos especiais de programação baseados nos GDDs. Introdução a boas práticas e sistemas de controle de qualidade de projetos web.
 
-Apresentação de primeiros protótipos. Discussão de problemas encontrados. Tópicos especiais de programação baseados nas dificuldades encontradas. Introdução a boas práticas e sistemas de controle de qualidade de projetos web.
+#### 03/10 - Oficina de jogo individual 2
 
-#### 03/10 - Finalização, playtesting e deployment
-
-Finalização e distribuição básica. Correção de bugs. Conceitos de playtesting e distribuição de jogo em Phaser. Entrega do jogo individual. Apresentação do projeto de jogo coletivo.
+Apresentação de protótipos. Discussão de problemas encontrados. Finalização e distribuição básica. Correção de bugs. Distribuição de jogo web. Apresentação do projeto de jogo coletivo.
 
 #### 10/10 - Oficina de jogo coletivo 1
 
-Apresentação de ideias e propostas para jogo coletivo. Discussão geral de escopo, técnicas e processos necessários. Trabalho no projeto.
+Entrega do jogo individual. Apresentação de ideias e propostas para jogo coletivo. Discussão geral de escopo, técnicas e processos necessários. Trabalho no projeto.
 
 #### 17/10 - Input e interatividade multi-plataforma
 
