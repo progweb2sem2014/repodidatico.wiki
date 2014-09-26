@@ -1,4 +1,6 @@
-Neste exercício, vamos ver como criar um jogo de pequeno escopo usando a ferramenta Phaser. O código completo está no repositório para download, na pasta `Exemplo_Pescaria`. A [documentação mais detalhada de cada linha de códico está disponível nesta página](https://dl.dropboxusercontent.com/u/18325132/Exemplo_FishingDerby/docs/a_pescaria.html).
+Neste exercício, vamos ver como criar um jogo de pequeno escopo usando a ferramenta Phaser. O código completo está no repositório para download, na pasta `Exemplo_Pescaria`.
+
+### [Versão comentada do código](https://dl.dropboxusercontent.com/u/18325132/Exemplo_FishingDerby/docs/a_pescaria.html)
 
 ## Planejamento
 
