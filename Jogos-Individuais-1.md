@@ -1,0 +1,1 @@
+Analisando os SGDDs, perccebemos que vários jogos apresentam sistemas parecidos. Para melhor desenvolver esses sistemas, é interessante analisá-los em conjunto, dando alguns direcionamentos sobre sua implementação.
