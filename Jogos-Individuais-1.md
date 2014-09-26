@@ -1,4 +1,4 @@
-Na aula de hoje (26/09), vamos trabalhar duas frentes relativas aos jogos individuais: [repensar o escopo](#pensando-o-escopo) de nossas ideias e analisar/estudar os [sistemas e features](#sistemas-e-features) que queremos incorporar.
+Na aula de hoje (26/09), vamos trabalhar duas frentes relativas aos jogos individuais: [repensar o escopo](#pensando-escopo) de nossas ideias e analisar/estudar os [sistemas e features](#sistemas-e-features) que queremos incorporar.
 
 ## Pensando escopo
 
