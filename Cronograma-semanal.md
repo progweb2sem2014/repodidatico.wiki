@@ -54,23 +54,19 @@ Apresentação de primeiros protótipos. Playtest coletivo. Peer review dos prot
 
 Apresentação de tópicos especiais conforme as necessidades dos projetos em desenvolvimento. Programação para servidores. Oficina de jogo coletivo 6.
 
-#### 28/11 - Terminando um jogo web
+#### 21/11 - Terminando um jogo web
 
 Testes de distribuição e plataforma para web. Métodos e plataformas para distribuição. Boas práticas de controle de qualidade. Conceitos básicos de webdesign.
 
-#### 21/11 - Apresentação dos jogos coletivos e debate
+#### 28/11 - Apresentação dos jogos coletivos e debate
 
-Dinâmica de debate e apresentação dos jogos em estágio beta. Discussão de métodos e aprendizados de programação. Tempo para trabalho no jogo.
+Dinâmica de debate e apresentação dos jogos em estágio beta. Discussão de métodos e aprendizados de programação. Entrega final do jogo coletivo e do relatório individual de aprendizado.
 
 #### 05/12 - Fechamento e avaliação da disciplina
 
-Entrega final do jogo coletivo e do relatório individual de aprendizado. Questionário e debate de avaliação da disciplina.
+Entrega das notas e termos de ciência. Questionário e debate de avaliação da disciplina.
 
 #### 12/12 - Tópicos especiais
 
-Entrega do jogo individual de recuperação.
-
-#### 19/12 - Entrega de notas
-
-Assinatura de termos de ciência de nota.
+Entrega do jogo individual de recuperação, caso necessário.
 
