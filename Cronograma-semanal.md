@@ -30,13 +30,13 @@ Apresentação das ideias para jogos. Discussão de escopo e técnicas envolvida
 
 Apresentação de protótipos. Discussão de problemas encontrados. Finalização e distribuição básica. Correção de bugs. Distribuição de jogo web. Apresentação do projeto de jogo coletivo.
 
-#### 10/10 - Oficina de jogo coletivo 1
+#### 10/10 - Oficina de jogos individuais 3
 
-Entrega do jogo individual. Apresentação de ideias e propostas para jogo coletivo. Discussão geral de escopo, técnicas e processos necessários. Trabalho no projeto.
+Apresentação de ideias para jogo coletivo. Discussão geral de escopo, técnicas e processos necessários. Trabalho no projeto de jogo individual.
 
 #### 17/10 - Input e interatividade multi-plataforma
 
-Como tratar inputs para diversas plataformas ao mesmo tempo, testar e refinar. Uso de bibliotecas externas. Como planejar e construir inputs. Oficina de jogo coletivo 2.
+Entrega do jogo individual. Como tratar inputs para diversas plataformas ao mesmo tempo, testar e refinar. Uso de bibliotecas externas. Como planejar e construir inputs. Oficina de jogo coletivo 2.
 
 #### 24/10 - Workflow de gráficos e assets
 

@@ -8,7 +8,10 @@ Aqui é onde você vai encontrar os materiais teóricos, conteúdos e links do c
 Este é um repositório em criação, espere mudanças ao longo do semestre.
 
 ---
-### Aula 03-10: [[Jogos Individuais 2]]
+
+### Aula 10-10: [[Jogos Individuais 3]]
+
+##### Aula 03-10: [[Jogos Individuais 2]]
 
 ##### Aula 26-09: [[Jogos Individuais 1]]
 
