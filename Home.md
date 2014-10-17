@@ -1,5 +1,7 @@
 Aqui é onde você vai encontrar os materiais teóricos, conteúdos e links do curso.
 
+#### [[Sobre jogos coletivos]]
+
 + [[Cronograma semanal]]
 + [[Links importantes]]
 + [[Referências e tutoriais]]
