@@ -9,7 +9,9 @@ Este é um repositório em criação, espere mudanças ao longo do semestre.
 
 ---
 
-### Aula 10-10: [[Jogos Individuais 3]]
+### Aula 17-10: [[Inputs e jogo coletivo]]
+
+##### Aula 10-10: [[Jogos Individuais 3]]
 
 ##### Aula 03-10: [[Jogos Individuais 2]]
 
