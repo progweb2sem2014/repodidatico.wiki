@@ -2,20 +2,43 @@ Nesta aula, vamos trabalhar dois tópicos: o **workflow de assets** (criação, 
 
 ## Workflow de assets
 
-Todo asset carregado durante o `preload` passa pela classe [`Phaser.Loader`](http://docs.phaser.io/Phaser.Loader.html). Vale a pena dar uma olhada em algumas de suas funções.
+Todo asset carregado durante o `preload` passa pela classe [`Phaser.Loader`](http://docs.phaser.io/Phaser.Loader.html) e depois é armazenado, usando chaves em texto, dentro de uma única instância da classe [`Phaser.Cache`](http://docs.phaser.io/Phaser.Cache.html). Vale a pena dar uma olhada em algumas de suas funções. A classe `Cache` tem uma série de funções que permitem a [verificação se algum asset foi carregado corretamente](http://examples.phaser.io/_site/view_full.html?d=loader&f=check+cache.js&t=check%20cache).
+
+Quando os arquivos são carregados (durante o `preload`), o Phaser dispara uma série de eventos que podemos usar para dar feedback ou criar funções em momentos específicos. Pode ser interessante para avisar os jogadores de carregamentos intermediários. [Veja o exemplo](http://examples.phaser.io/_site/view_full.html?d=loader&f=load+events.js&t=load%20events).
 
 #### Imagens
 
+```javascript
+game.load.image('imageKey', 'assets/sprites/phaser2.png');
+```
+
 #### Spritesheets
+
+```javascript
+game.load.spritesheet('animado', 'assets/sprites/sprites.png', 32, 32);
+sprite.animations.add('walk');
+sprite.animations.play('walk', 50, true);
+```
 
 #### Tilemaps
 
-Para caarregar mapas, são necessárias duas informações diferentes: o *tilemap*, com as informações sobre a disposição dos tiles no level em questão, e o *tileset*, que é a imagem de referência.
+Para carregar mapas, são necessárias duas informações diferentes: o *tilemap*, com as informações sobre a disposição dos tiles no level em questão, e o *tileset*, que é a imagem de referência.
+
+[Exemplo](http://examples.phaser.io/_site/view_full.html?d=loader&f=load+tilemap+json.js&t=load%20tilemap%20json)
 
 #### Sons
 
+```javascript
+game.load.audio('boden', ['assets/audio/bodenstaendig_2000_in_rock_4bit.mp3', 'assets/audio/bodenstaendig_2000_in_rock_4bit.ogg']);
+```
+
+[Exemplo: Som](http://examples.phaser.io/_site/view_full.html?d=loader&f=load+audio.js&t=load%20audio)
+
 #### Atlas
 
+Atlas são uma forma de juntar vários sprites e imagens em uma única imagem que tem um arquivo auxiliar informando o nome e coordenadas de cada um dos sprites que a compõem. O objetivo com isso é economizar carregamento e memória, o que pode ser essencial quando o jogo for lançado. Os custos de servidor e a performance em dispositivos móveis são bastante beneficiados pelo uso de atlas. Algumas ferramentas que podem gerar atlas: [ShoeBox](http://renderhjs.net/shoebox/) e [TexturePacker](https://www.codeandweb.com/texturepacker).
+
+[Exemplo de carregamento de atlas](http://examples.phaser.io/_site/view_full.html?d=loader&f=load+texture+atlas.js&t=load%20texture%20atlas).
 
 ## Dados locais
 
