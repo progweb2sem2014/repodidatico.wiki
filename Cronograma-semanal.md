@@ -50,11 +50,7 @@ Organização de projetos e dados, performance. Como criar agentes inteligentes 
 
 Apresentação de primeiros protótipos. Playtest coletivo. Peer review dos protótipos. Discussão de próximos passos em cada projeto. Oficina de jogo coletivo 5.
 
-#### 14/11 - Tópicos especiais e oficina de jogo coletivo
-
-Apresentação de tópicos especiais conforme as necessidades dos projetos em desenvolvimento. Programação para servidores. Oficina de jogo coletivo 6.
-
-#### 21/11 - Terminando um jogo web
+#### 14/11 - Terminando um jogo web
 
 Testes de distribuição e plataforma para web. Métodos e plataformas para distribuição. Boas práticas de controle de qualidade. Conceitos básicos de webdesign.
 
