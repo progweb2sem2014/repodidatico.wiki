@@ -11,7 +11,9 @@ Este é um repositório em criação, espere mudanças ao longo do semestre.
 
 ---
 
-### Aula 24-10: [[Workflow de assets e dados locais]]
+#### Aula 07-11: [[Integração de REST APIs]]
+
+##### Aula 24-10: [[Workflow de assets e dados locais]]
 
 ##### Aula 17-10: [[Inputs e jogo coletivo]]
 
