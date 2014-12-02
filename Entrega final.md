@@ -8,6 +8,7 @@ A entrega será realizada por **email (um email por pessoa)**, que deve ter em a
  - Arquivo **POST-MORTEM.pdf**, contendo um post-mortem coletivo sobre o desenvolvimento do jogo (igual para todos os membros de um grupo).
  - Um arquivo **RESENHA_Nome.pdf** por membro do grupo, com a sua resenha individual de aprendizado (um por pessoa). *Ex. RESENHA_Enric.pdf*.
  - Pasta **JOGO_COLETIVO**, que deve ser executável a partir do Brackets - Live Preview, contendo todo o código fonte e arquivos utilizados no jogo coletivo.
+ - Pasta **MATERIAIS_JOGO_COLETIVO**, contendo protótipos relevantes e documentos de game design.
  
 ### Sobre post-mortem
 
