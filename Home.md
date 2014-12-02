@@ -1,7 +1,16 @@
 Aqui é onde você vai encontrar os materiais teóricos, conteúdos e links do curso.
 
-#### [[Sobre jogos coletivos]]
+#### [[Entrega final]]
 
+Lembrando sobre a avaliação: 
+
+Cada entrega de jogo digital deve conter os seguintes elementos: documento de game design, protótipos, versão final e post-mortem. Um jogo só será considerado devidamente entregue se o professor tiver acesso a todos esses elementos. Cada elemento será avaliado segundo sua adequação temática e de escopo e sua qualidade técnica. A nota máxima para o jogo individual é de 4 pontos e do jogo coletivo, 5 pontos.
+
+O relatório individual de aprendizado vale 1 ponto. Deve articular conceitos e métodos discutidos nas aulas, experiências práticas e os conceitos discutidos no curso, além de uma reflexão crítica sobre o trabalho desenvolvido.
+
+> Média Final = Jogo individual + Jogo coletivo + Relatório de aprendizado;
+
++ [[Sobre jogos coletivos]]
 + [[Cronograma semanal]]
 + [[Links importantes]]
 + [[Referências e tutoriais]]
