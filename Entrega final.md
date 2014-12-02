@@ -23,7 +23,7 @@ O texto não pode ser uma lista de itens simples. É um texto corrido, de até u
 
 ### Sobre a resenha de aprendizado
 
-É um texto curto, individual, com 1 página de duração. A resenha crítica de aprendizado deve articular conceitos e métodos discutidos nas aulas e a sua experiências prática com o conteúdo em questão. Exemplos de assuntos a serem discutidas:
+É um texto curto, individual, com 1 página de duração. A resenha crítica de aprendizado deve articular conceitos e métodos discutidos nas aulas e a sua experiências prática com o conteúdo em questão. Exemplos de assuntos a serem discutidos:
 
 - O que mais lhe interessou?
 - Que ferramentas práticas e conceitos teóricos lhe pareceram mais relevantes? Quais menos?
