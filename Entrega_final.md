@@ -1,5 +1,7 @@
 Aqui estão os requisitos para a entrega dos jogos coletivos.
 
+**PRAZO: sexta-feira, dia 5/12, até as 18h. Atrasos terão a nota máxima descontada em 0,5 ponto por dia.**
+
 A entrega será realizada por **email (um email por pessoa)**, que deve ter em anexo um **arquivo .zip**. Este arquivo deve ser da seguinte forma:
 
  - Arquivo **LEIA-ME.txt**, contendo os nomes de todos os membros do grupo. No caso de publicação online em sites ou hospedagem própria, a URL de acesso deve estar dentro deste arquivo.
