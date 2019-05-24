@@ -2,7 +2,7 @@ Exercícios de Javascript apresentados no dia 05 de setembro.
 
 #### Exercício 1
 
-Faça um programa que leia 2 números, some-os e exiba uma mensagem com o resultado apenas se o resultado for maior que 100.
+Faça um programa que leia 2 números, some-os e exiba uma mensagem com o resultado comparando se os valores são maiores, menores ou iguais a 100.
 
 ```javascript
 var um = parseInt(window.prompt('Digite o primeiro valor:', 'Digite aqui!')); 
