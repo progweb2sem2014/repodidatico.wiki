@@ -5,15 +5,19 @@ Exercícios de Javascript apresentados no dia 05 de setembro.
 Faça um programa que leia 2 números, some-os e exiba uma mensagem com o resultado apenas se o resultado for maior que 100.
 
 ```javascript
-var v1, v2, soma;
-console.log ("Digite o 1o valor: ");
-v1 = Number (prompt ());
-console.log ("Digite o 2o valor: ");
-v2 = Number (prompt ());
-soma = v1 + v2;
-if (soma > 100) {
-    console.log ("O resultado é " + soma);
-}
+var um = parseInt(window.prompt('Digite o primeiro valor:', 'Digite aqui!')); 
+var dois = parseInt(window.prompt('Digite o segundo valor:', 'Digite aqui!'));
+var soma = um + dois;
+
+ if(soma > 100){
+     alert(soma + " é maior do que 100!");
+   }
+ else if(soma == 100){
+     alert(soma + " é igual a 100!");
+   }
+ else{
+     alert(soma + " é menor do que 100!");
+   }
 ```
 
 #### Exercício 2
