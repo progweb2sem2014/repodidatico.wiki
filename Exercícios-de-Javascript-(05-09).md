@@ -5,6 +5,7 @@ Exercícios de Javascript apresentados no dia 05 de setembro.
 Faça um programa que leia 2 números, some-os e exiba uma mensagem com o resultado comparando se os valores são maiores, menores ou iguais a 100.
 
 ```javascript
+
 var um = parseInt(window.prompt('Digite o primeiro valor:', 'Digite aqui!')); 
 var dois = parseInt(window.prompt('Digite o segundo valor:', 'Digite aqui!'));
 var soma = um + dois;
@@ -18,18 +19,19 @@ var soma = um + dois;
  else{
      alert(soma + " é menor do que 100!");
    }
+
 ```
 
 #### Exercício 2
 Escreva um programa que calcule e mostre a tabuada (até 10x)  de um número qualquer, digitado pelo usuário.
 
 ```javascript
-console.log("Digite o 1o valor: ");
-var valor = Number (prompt());
-for (var contador = 1; contador <= 10; contador++) {
-    var tabuada = contador * valor;
-    console.log (valor + " x " + contador + " = " + tabuada);
-}
+
+ valor = parseInt(window.prompt('Digite o valor da tabuada para ser impressa'));
+ for(count=1; count<=10; count++){
+    document.write(valor + " X " + count + " = " + (count*valor)+"<br>");
+ }
+
 ```
 
 #### Exercício 3
